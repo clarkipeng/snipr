@@ -134,5 +134,3 @@ You will connect to the shared backend automatically.
 - **Why does `amplify_outputs.json` keep changing?** When you run `npm run amplify:sandbox`, it runs in **watch mode**: it watches the `amplify/` folder and redeploys on any file change. Each deploy regenerates `amplify_outputs.json`. So editing anything under `amplify/` (or the sandbox syncing) will overwrite that file. To deploy once without watching (so the file isn’t overwritten again), use `npm run amplify:sandbox:once`.
 - The sandbox owner must keep `npm run amplify:sandbox` running for schema changes to auto-deploy.
 - Do **not** commit `.env` or `~/.aws/credentials`.
-
-By [Clark Peng](https://clarkipeng.github.io)
